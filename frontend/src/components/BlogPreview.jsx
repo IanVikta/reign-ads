@@ -165,7 +165,7 @@ const BlogPreview = () => {
           </motion.div>
 
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-4">
-            <h2 className="text-3xl md:text-4xl font-black text-gray-900 leading-tight uppercase font-display">
+            <h2 className="text-3xl md:text-4xl font-black text-[#DFB233] leading-tight uppercase font-display">
               Stay Informed with{' '}
               <span style={{ color: BRAND_BLUE }}>Industry Trends</span>
             </h2>

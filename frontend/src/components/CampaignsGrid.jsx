@@ -177,7 +177,7 @@ const CampaignsGrid = () => {
 
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-6">
             <div>
-              <h2 className="text-3xl md:text-4xl font-black text-gray-900 leading-tight uppercase">
+              <h2 className="text-3xl md:text-4xl font-black text-[#DFB233] leading-tight uppercase">
                 Featured <span style={{ color: BRAND_BLUE }}>Campaigns</span>
               </h2>
             </div>

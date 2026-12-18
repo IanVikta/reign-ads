@@ -348,7 +348,7 @@ const LocationsMap = () => {
             <p className="text-xs font-bold uppercase tracking-[0.35em]" style={{ color: BB }}>Our Reach</p>
           </div>
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-4">
-            <h2 className="text-3xl md:text-4xl font-black text-gray-900 leading-tight">
+            <h2 className="text-3xl md:text-4xl font-black text-[#DFB233] leading-tight">
               Coverage <span style={{ color: BB }}>Radar</span>
             </h2>
             <p className="text-gray-400 text-sm max-w-xs md:text-right">
@@ -463,7 +463,7 @@ const LocationsMap = () => {
               </div>
             </div>
 
-            <div className="overflow-y-auto flex-grow">
+            <div className="overflow-y-auto overflow-x-hidden scrollbar-none flex-grow">
               {filtered.map(loc => (
                 <LocationRow key={loc.id} loc={loc}
                   isActive={active?.id === loc.id}

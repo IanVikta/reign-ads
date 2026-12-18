@@ -127,7 +127,7 @@ const ServicesGrid = () => {
           </div>
 
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-6">
-            <h2 className="text-3xl md:text-5xl font-black leading-tight text-gray-900 uppercase">
+            <h2 className="text-3xl md:text-5xl font-black leading-tight text-[#DFB233] uppercase">
               Our{' '}
               <span className="relative inline-block" style={{ color: BB }}>
                 Solutions

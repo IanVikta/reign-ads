@@ -100,7 +100,7 @@ const Blog = () => {
               <p className="text-xs font-bold uppercase tracking-[0.35em]" style={{ color: BB }}>Industry Insights</p>
               <span className="h-px w-8 inline-block" style={{ background: BG }} />
             </div>
-            <h1 className="font-black text-gray-900 leading-tight mb-4" style={{ fontSize: 'clamp(2rem, 5vw, 3.5rem)' }}>
+            <h1 className="font-black text-[#DFB233] leading-tight mb-4" style={{ fontSize: 'clamp(2rem, 5vw, 3.5rem)' }}>
               Our <span style={{ color: BB }}>Blog</span>
             </h1>
             <p className="text-gray-500 text-base max-w-xl leading-relaxed">
@@ -126,7 +126,7 @@ const Blog = () => {
       <section className="py-14 bg-gray-50 border-t border-gray-100">
         <div className="container mx-auto px-6 text-center">
           <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }}>
-            <h2 className="text-3xl md:text-4xl font-black text-gray-900 mb-3">Ready to Start Your <span style={{ color: BB }}>Campaign?</span></h2>
+            <h2 className="text-3xl md:text-4xl font-black text-[#DFB233] mb-3">Ready to Start Your <span style={{ color: BB }}>Campaign?</span></h2>
             <p className="text-gray-400 text-sm max-w-sm mx-auto mb-7">Let's discuss how outdoor advertising can elevate your brand visibility across East Africa.</p>
             <Link to="/contact">
               <button className="px-10 py-3.5 text-xs font-extrabold uppercase tracking-widest text-white transition-all"

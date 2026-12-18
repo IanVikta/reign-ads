@@ -416,7 +416,7 @@ const GetQuote = () => {
               <p className="text-xs font-bold uppercase tracking-[0.35em]" style={{ color: BB }}>Free Quote</p>
               <span className="h-px w-8 inline-block" style={{ background: BG }} />
             </div>
-            <h1 className="font-black text-gray-900 leading-tight mb-4" style={{ fontSize: 'clamp(2rem, 5vw, 3.5rem)' }}>
+            <h1 className="font-black text-[#DFB233] leading-tight mb-4" style={{ fontSize: 'clamp(2rem, 5vw, 3.5rem)' }}>
               Request a <span style={{ color: BB }}>Custom Quote</span>
             </h1>
             <p className="text-gray-500 text-base max-w-lg leading-relaxed">

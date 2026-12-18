@@ -169,7 +169,7 @@ const TeamSection = () => {
         <div className="md:hidden mb-2">
           <SectionEyebrow label="Meet The Team" />
           <div className="flex flex-col gap-2">
-            <h2 className="text-4xl font-black text-gray-900 leading-tight">
+            <h2 className="text-4xl font-black text-[#DFB233] leading-tight">
               The People Behind <span style={{ color: BB }}>Our Success</span>
             </h2>
           </div>
@@ -189,7 +189,7 @@ const TeamSection = () => {
             {/* Desktop Header aligned beside the head, sitting cleanly above the card */}
             <div className="hidden md:block absolute top-2 left-[42%] lg:left-[45%] right-0 z-30 pr-6">
               <SectionEyebrow label="Meet The Team" />
-              <h2 className="text-3xl lg:text-4xl xl:text-5xl font-black text-gray-900 leading-tight">
+              <h2 className="text-3xl lg:text-4xl xl:text-5xl font-black text-[#DFB233] leading-tight">
                 The People Behind <span style={{ color: BB }}>Our Success</span>
               </h2>
             </div>

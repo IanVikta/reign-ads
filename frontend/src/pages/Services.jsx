@@ -233,7 +233,7 @@ const Services = () => {
                 initial={{ opacity: 0, y: 30 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.65, delay: 0.1, ease: [0.22, 1, 0.36, 1] }}
-                className="font-black text-gray-900 tracking-tight leading-[1.08] mb-6"
+                className="font-black text-[#DFB233] tracking-tight leading-[1.08] mb-6"
                 style={{ fontSize: 'clamp(2.25rem, 4.8vw, 3.75rem)' }}
               >
                 Full-Service Outdoor{' '}
@@ -592,7 +592,7 @@ const Services = () => {
                   Start a Campaign
                 </p>
               </div>
-              <h2 className="text-2xl md:text-4xl font-black text-gray-900 tracking-tight leading-tight mb-3">
+              <h2 className="text-2xl md:text-4xl font-black text-[#DFB233] tracking-tight leading-tight mb-3">
                 Ready to Plan Your Next <span style={{ color: BB }}>Outdoor Campaign?</span>
               </h2>
               <p className="text-gray-600 text-sm md:text-base leading-relaxed">

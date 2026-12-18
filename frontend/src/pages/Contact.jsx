@@ -109,7 +109,7 @@ const Contact = () => {
               <p className="text-xs font-bold uppercase tracking-[0.35em]" style={{ color: BB }}>Let's Talk</p>
               <span className="h-px w-8 inline-block" style={{ background: BG }} />
             </div>
-            <h1 className="font-black text-gray-900 leading-tight mb-4" style={{ fontSize: 'clamp(2rem, 5vw, 3.5rem)' }}>
+            <h1 className="font-black text-[#DFB233] leading-tight mb-4" style={{ fontSize: 'clamp(2rem, 5vw, 3.5rem)' }}>
               Get In <span style={{ color: BB }}>Touch</span>
             </h1>
             <p className="text-gray-500 text-base max-w-xl leading-relaxed">
@@ -128,7 +128,7 @@ const Contact = () => {
             {/* Left: Info */}
             <motion.div initial={{ opacity: 0, x: -30 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true }} transition={{ duration: 0.65 }}
               className="lg:col-span-2 space-y-0">
-              <h2 className="text-2xl font-black text-gray-900 mb-2">Contact <span style={{ color: BB }}>Information</span></h2>
+              <h2 className="text-2xl font-black text-[#DFB233] mb-2">Contact <span style={{ color: BB }}>Information</span></h2>
               <p className="text-gray-400 text-sm mb-8 leading-relaxed">Whether you're launching a campaign or just exploring options — we're always ready to help.</p>
 
               <div className="space-y-4 mb-10">

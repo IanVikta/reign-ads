@@ -2,7 +2,7 @@ export const teamMembers = [
   {
     id: 'ibrahim-kavuma',
     name: 'Ibrahim Ryan Kavuma',
-    position: 'Team Leader & Head of Production',
+    position: 'Team Leader',
     image: '/images/about/hajji.png',
     bio: 'Leading our production team with excellence and innovation'
   },
@@ -52,6 +52,13 @@ export const teamMembers = [
     id: 'daudi-sebagala',
     name: 'Daudi Sebagala',
     position: 'Head of Media FX',
+    image: '/images/about/Daud.jpg',
+    bio: 'Crafting stunning visual effects and high-impact media content'
+  },
+  {
+    id: 'daudi-sebagala',
+    name: 'Daudi Sebagala',
+    position: 'Head of Production',
     image: '/images/about/Daud.jpg',
     bio: 'Crafting stunning visual effects and high-impact media content'
   }

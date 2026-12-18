@@ -163,7 +163,7 @@ const Portfolio = () => {
             </div>
 
             <div className="mb-6">
-              <h1 className="font-black text-gray-900 leading-tight mb-3 uppercase" style={{ fontSize: 'clamp(2rem, 5vw, 3.5rem)' }}>
+              <h1 className="font-black text-[#DFB233] leading-tight mb-3 uppercase" style={{ fontSize: 'clamp(2rem, 5vw, 3.5rem)' }}>
                 Our <span style={{ color: BB }}>Portfolio</span>
               </h1>
               <p className="text-gray-500 text-sm max-w-xl leading-relaxed font-light">
@@ -400,7 +400,7 @@ const Portfolio = () => {
       <section className="py-14 bg-white border-t border-gray-100">
         <div className="container mx-auto px-6 text-center">
           <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }}>
-            <h2 className="text-3xl md:text-4xl font-black text-gray-900 mb-3 uppercase">Your Brand Could Be <span style={{ color: BB }}>Next</span></h2>
+            <h2 className="text-3xl md:text-4xl font-black text-[#DFB233] mb-3 uppercase">Your Brand Could Be <span style={{ color: BB }}>Next</span></h2>
             <p className="text-gray-400 text-sm max-w-sm mx-auto mb-7 font-light">Let's create a campaign that dominates the skyline and delivers measurable results for your brand.</p>
             <Link to="/contact">
               <button className="px-10 py-3.5 text-xs font-black uppercase tracking-widest text-white transition-all rounded-none font-mono"

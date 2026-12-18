@@ -66,7 +66,7 @@ const PageHero = ({ eyebrow, title, highlight, sub, actions }) => (
           <p className="text-xs font-bold uppercase tracking-[0.35em]" style={{ color: BB }}>{eyebrow}</p>
           <span className="h-px w-8 inline-block" style={{ background: BG }} />
         </div>
-        <h1 className="font-black text-gray-900 leading-tight mb-4" style={{ fontSize: 'clamp(2rem, 5vw, 3.5rem)' }}>
+        <h1 className="font-black text-[#DFB233] leading-tight mb-4" style={{ fontSize: 'clamp(2rem, 5vw, 3.5rem)' }}>
           {title}{' '}<span style={{ color: BB }}>{highlight}</span>
         </h1>
         {sub && <p className="text-gray-500 text-base max-w-xl leading-relaxed mb-8 mx-auto text-center">{sub}</p>}
@@ -149,7 +149,7 @@ const About = () => {
             <span className="h-px w-8 inline-block" style={{ background: BG }} />
           </div>
           
-          <h2 className="text-3xl md:text-4xl font-black text-gray-900 leading-tight">
+          <h2 className="text-3xl md:text-4xl font-black text-[#DFB233] leading-tight">
             A Journey of <span style={{ color: BB }}>Excellence</span>
           </h2>
  
@@ -200,7 +200,7 @@ const About = () => {
             <span className="h-px w-8 inline-block" style={{ background: BG }} />
           </div>
           
-          <h2 className="text-3xl md:text-4xl font-black text-gray-900 leading-tight">
+          <h2 className="text-3xl md:text-4xl font-black text-[#DFB233] leading-tight">
             Mission &amp; <span style={{ color: BB }}>Vision</span>
           </h2>
  
@@ -309,7 +309,7 @@ const About = () => {
             <span className="h-px w-8 inline-block" style={{ background: BG }} />
           </div>
           
-          <h2 className="text-3xl md:text-4xl font-black text-gray-900 leading-tight">
+          <h2 className="text-3xl md:text-4xl font-black text-[#DFB233] leading-tight">
             Our Core <span style={{ color: BB }}>Values</span>
           </h2>
  
@@ -358,45 +358,90 @@ const About = () => {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.65, delay: 0.15 }}
-            className="relative bg-white shadow-2xl p-8 md:p-12"
+            className="relative"
             style={{
-              borderBottomRightRadius: '80px',
-              boxShadow: '0 20px 40px rgba(2,32,170,0.15)'
+              filter: 'drop-shadow(0 24px 36px rgba(1, 9, 58, 0.4))'
             }}
           >
-            {/* The Page Curl Effect */}
+            {/* Paper Sheet with clipped bottom-right corner */}
             <div
-              className="absolute bottom-0 right-0 w-20 h-20 bg-gradient-to-tr from-transparent via-gray-200 to-gray-300 pointer-events-none"
+              className="relative bg-white p-8 md:p-12 pb-12 md:pb-14"
               style={{
-                borderTopLeftRadius: '85px',
-                boxShadow: '-10px -10px 20px rgba(0,0,0,0.1)',
-                borderLeft: '1px solid rgba(0,0,0,0.06)',
-                borderTop: '1px solid rgba(0,0,0,0.06)'
+                clipPath: 'polygon(0 0, 100% 0, 100% calc(100% - 78px), calc(100% - 78px) 100%, 0 100%)'
               }}
-            />
+            >
+              {/* CEO Text */}
+              <div className="space-y-6 text-gray-700 text-sm md:text-base leading-relaxed">
+                <p>
+                  <span className="font-bold text-gray-900" style={{ color: BB }}>At Reign Ads Limited</span>, we believe that outdoor advertising is more than just visibility. It is about creating lasting impressions that connect brands with people in meaningful ways.
+                </p>
+                <p>
+                  Since our establishment in 2015, we have grown into a trusted leader in out-of-home advertising, offering innovative solutions that combines creativity, technology and strategic placement of adverts.
+                </p>
+                <p>
+                  Our portfolio spans from digital & static billboards, exterior & interior branding, streetpole & suburban signs advertising, kilometre marker signs, vehicle branding, fabrication works, trade marketing, and printing services, to give our clients a one stop solution.
+                </p>
+                <p className="italic font-medium text-gray-950">
+                  Reign Ads' vision is simple yet powerful: <strong style={{ color: BB }}>to be the trusted partner for brands that dare to stand out, inspire, and lead.</strong> We are committed to transforming everyday spaces into dynamic storytelling platforms that elevate businesses and enrich communities.
+                </p>
+                <p>
+                  With end-to-end production, installation, and events management, we ensure every brand presence is consistent, relevant, and unforgettable.
+                </p>
 
-            {/* CEO Text */}
-            <div className="space-y-6 text-gray-700 text-sm md:text-base leading-relaxed">
-              <p>
-                <span className="font-bold text-gray-900" style={{ color: BB }}>At Reign Ads Limited</span>, we believe that outdoor advertising is more than just visibility. It is about creating lasting impressions that connect brands with people in meaningful ways.
-              </p>
-              <p>
-                Since our establishment in 2015, we have grown into a trusted leader in out-of-home advertising, offering innovative solutions that combines creativity, technology and strategic placement of adverts.
-              </p>
-              <p>
-                Our portfolio spans from digital & static billboards, exterior & interior branding, streetpole & suburban signs advertising, kilometre marker signs, vehicle branding, fabrication works, trade marketing, and printing services, to give our clients a one stop solution.
-              </p>
-              <p className="italic font-medium text-gray-950">
-                Reign Ads' vision is simple yet powerful: <strong style={{ color: BB }}>to be the trusted partner for brands that dare to stand out, inspire, and lead.</strong> We are committed to transforming everyday spaces into dynamic storytelling platforms that elevate businesses and enrich communities.
-              </p>
-              <p>
-                With end-to-end production, installation, and events management, we ensure every brand presence is consistent, relevant, and unforgettable.
-              </p>
-
-              <div className="pt-6 border-t border-gray-100">
-                <h4 className="font-black text-gray-950 text-base" style={{ color: BB }}>CEO Reign Ads</h4>
+                <div className="pt-6 border-t border-gray-100">
+                  <h4 className="font-black text-gray-950 text-base" style={{ color: BB }}>CEO Reign Ads</h4>
+                </div>
               </div>
             </div>
+
+            {/* Realistic Page Curl Overlay */}
+            <svg
+              viewBox="-32 -32 112 112"
+              className="absolute bottom-0 right-0 w-[112px] h-[112px] pointer-events-none select-none"
+              aria-hidden="true"
+            >
+              <defs>
+                <clipPath id="ceoPaperArea">
+                  <polygon points="-32,-32 80,-32 80,0 0,80 -32,80" />
+                </clipPath>
+                <filter id="ceoCurlSoftShadow" x="-40%" y="-40%" width="180%" height="180%">
+                  <feGaussianBlur stdDeviation="5.5" />
+                </filter>
+                <filter id="ceoCurlTightShadow" x="-30%" y="-30%" width="160%" height="160%">
+                  <feGaussianBlur stdDeviation="1.8" />
+                </filter>
+                <linearGradient id="ceoCurlSurface" x1="48" y1="48" x2="12" y2="12" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stopColor="#b8c2d0" />
+                  <stop offset="16%" stopColor="#e2e8f0" />
+                  <stop offset="38%" stopColor="#ffffff" />
+                  <stop offset="72%" stopColor="#f3f5f9" />
+                  <stop offset="100%" stopColor="#dce3ed" />
+                </linearGradient>
+              </defs>
+
+              {/* Soft cast shadow on the white paper under the lifted corner */}
+              <g clipPath="url(#ceoPaperArea)">
+                <path
+                  d="M 0,80 C 10,52 10,26 8,8 C 26,10 52,10 80,0 L 42,42 Z"
+                  fill="rgba(15, 23, 42, 0.24)"
+                  filter="url(#ceoCurlSoftShadow)"
+                />
+                <path
+                  d="M 0,80 C 12,56 14,32 13,13 C 32,14 56,12 80,0 L 44,44 Z"
+                  fill="rgba(15, 23, 42, 0.14)"
+                  filter="url(#ceoCurlTightShadow)"
+                />
+              </g>
+
+              {/* Curled paper flap */}
+              <path
+                d="M 0,80 C 12,56 14,32 14,14 C 32,14 56,12 80,0 Q 47,47 0,80 Z"
+                fill="url(#ceoCurlSurface)"
+                stroke="rgba(15, 23, 42, 0.08)"
+                strokeWidth="0.75"
+                strokeLinejoin="round"
+              />
+            </svg>
           </motion.div>
         </div>
       </section>
@@ -420,7 +465,7 @@ const About = () => {
                 <span className="h-[2px] w-5 rounded-full inline-block" style={{ background: BG }} />
                 <p className="text-[10px] font-bold uppercase tracking-[0.25em]" style={{ color: BB }}>Start A Campaign</p>
               </div>
-              <h2 className="text-2xl md:text-3xl font-black text-gray-900 leading-tight uppercase tracking-tight">
+              <h2 className="text-2xl md:text-3xl font-black text-[#DFB233] leading-tight uppercase tracking-tight">
                 Ready to dominate the <span style={{ color: BB }}>skyline?</span>
               </h2>
               <p className="text-gray-400 text-sm leading-relaxed font-light">

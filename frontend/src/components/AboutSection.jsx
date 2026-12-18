@@ -47,7 +47,7 @@ const AboutSection = () => {
               </p>
             </div>
 
-            <h2 className="text-3xl md:text-4xl font-black text-gray-900 mb-4 leading-tight">
+            <h2 className="text-3xl md:text-4xl font-black text-[#DFB233] mb-4 leading-tight">
               Uganda's Premier{' '}
               <span style={{ color: BRAND_BLUE }}>Outdoor Advertising Partner</span>
             </h2>
